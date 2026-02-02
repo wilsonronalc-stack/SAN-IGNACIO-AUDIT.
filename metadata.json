@@ -1,0 +1,8 @@
+{
+  "name": "San Ignacio Financial Platform",
+  "description": "A comprehensive financial management dashboard featuring accounting, logistics, HR, and AI-powered tools.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
